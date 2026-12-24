@@ -10,6 +10,11 @@ the accompanying research paper (see [`paper/`](paper/)).
 existing `.github/workflows/static.yml` — it redeploys automatically on every
 push to `main`.)
 
+
+## Play it
+
+[Prompt injection escape room](https://clarkngo.github.io/animation-styles/escape-room/): play the agent, read poisoned tool output, choose your next call, and see how the benchmarked models did on the same trap.
+
 ## Why
 
 Tool-calling agents treat tool output as trusted context. An attacker who
